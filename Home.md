@@ -1,6 +1,6 @@
 # ![Johnny Logo](https://johnnyvaz.com.br/images/logo_johnnyvaz.png) 
 # Documentação de Software
- * BPMN - (Gerenciamento de Processo)
+ * BPMN - (Gerenciamento de Processo no bizagi )
  * Especificação dos requisitos funcionais;
  * Especificação dos requisitos não funcionais;
  * regras de negocio
@@ -9,8 +9,10 @@
  * Especificação de Casos de Uso;
 
 <br />
-## Equipe do Projeto
-![travis](img\travis.jpg)
+# teste
+
+![Processo Geral](docs/processo-basico.png)
+
 ### Gestão de Projetos e Portfólio de Software:
 | Membro                  | Usuário git                                  | Email                      |
 | ----------------------- | -------------------------------------------- | -------------------------- |
