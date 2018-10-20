@@ -12,7 +12,7 @@ A princípio está padronizado os seguintes campos para classificação:
 
 ![labels](https://github.com/johnnyvaz1/DocumentacaoSoftware/blob/master/docs/labels-issues.png)
 
-Obs: Esses campos devem ser alterados conforma a necessidade do projeto
+Obs: Esses campos devem ser alterados conforme a necessidade do projeto
 
 # Conceitos das Classificações no Github
 
