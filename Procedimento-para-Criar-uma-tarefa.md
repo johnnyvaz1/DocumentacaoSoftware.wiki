@@ -7,3 +7,8 @@
 
 ![Classificando a tarefa](https://github.com/johnnyvaz1/DocumentacaoSoftware/blob/master/docs/classificar-tarefa.gif)
 
+## Labels 
+A princípio está padronizado os seguintes campos para classificação:
+
+![labels](https://github.com/johnnyvaz1/DocumentacaoSoftware/blob/master/docs/labels-issues.png)
+
