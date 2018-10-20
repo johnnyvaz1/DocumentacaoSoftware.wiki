@@ -1,14 +1,5 @@
 # Histórico de revisões deste documento
 
-|Data       |Versão|Descrição     |Autor  |
-|-----------|------|--------------|-------|
-| 24/08/2016| 1.0  | Criação da estrutura do plano e preenchimento tópicos 1, 2 e 2.3| Jessica|
-| 25/08/2016| 1.1  | Evolução do tópico 2| Pedro|
-| 25/08/2016| 1.2  | Adicionados tópicos 2.4 e 2.5| Allan|
-| 27/08/2016| 1.3  | Mescla dos tópicos 1 e 2 e atualização do documento| Elaine|
-| 27/08/2016| 1.4  | Correção na numeração dos tópicos. Adição do conteúdo do tópico 2.4. Adicionado tópico 3.| Allan|
-| 13/09/2016| 1.5  | Adequação da estrutura do plano| Pedro|
-
 ## 1. Introdução
 O presente documento detalha o planejamento da comunicação entre os alunos das disciplinas de Métodos de Desenvolvimento de Software e Gestão de Portifólios e Projetos da Universidade de Brasília, Faculdade Gama, em relação ao projeto SAS durante o segundo semestre do ano de 2016. Essa comunicação é extremamente importante para o sucesso do projeto, já que por ser um time, deve-se trabalhar todos juntos.
 
