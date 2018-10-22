@@ -7,20 +7,24 @@ Abaixo segue um modelo
 
 
 `Horário | 00:00 a 00:00|`
+
 `---------|-----------------|`
+
 `Local   | |`
+
 `Editor da ata ||`
 
 `## Participantes`
 
  `grupo1 | grupo2   |`
+
 `---------|-----------------|`
 `Fulano | Beltrano |`
 
 `## Pauta`
 
 `1. `
-`2. `
+
 
 `## Observações`
 
