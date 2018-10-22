@@ -52,38 +52,37 @@ copie o código abaixo e coloque no corpo do wiki para facilitar o preenchimento
 
 `1. `
 
-Este código será mostrado da seguinte forma:
+Exemplo Preenchido:
 
-# Ata da Reunião  00/00/2018
 
-Horário | 00:00 a 00:00|
+# Ata da Reunião 27/08/2018
 
+Horario | 16:10 a 17:00 |
 ---------|-----------------|
-
-Local   | |
-
-Editor da ata ||
+Local   | I8 |
+Editor da ata | Jessica |
 
 ## Participantes
 
-grupo1 | grupo2   |
-
+Desenolvedores | Analistas   |
 ---------|-----------------|
-
-Fulano | Beltrano |
+Lucas  |Allan  (Ausente) |
+Hugo  |Jessica  |
+Fabíola  (Ausente)|Pedro  |
+Vitor  |Elaine   |
+Luis |Gustavo |
 
 ## Pauta
 
-1. 
-
-## Observações
-
-1. 
+1. Capacitação da Equipe: 
+ * Treinamento de teste unitário
+ * Treinamento de teste de aceitação
+ * Integração Contínua
 
 ## Ações
 
-1. 
+1. Validar com o cliente:
+ * É pra entrar no sistema com a matrícula? 
+ * Nós Analistas podemos implementar dois casos de uso?
+ * Validar cronograma com a fulana
 
-## Decisões
-
-1. 
