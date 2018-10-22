@@ -1,38 +1,39 @@
 # Modelo de Ata
 
-Abaixo segue um modelo `
-
-# Ata da Reunião  / /2018
+Abaixo segue um modelo 
 
 
-Horário | 00:00 a 00:00|
----------|-----------------|
-Local   | |
-Editor da ata ||
+`# Ata da Reunião  / /2018`
 
-## Participantes
 
- grupo1 | grupo2   |
----------|-----------------|
-Fulano | Beltrano |
+`Horário | 00:00 a 00:00|`
+`---------|-----------------|`
+`Local   | |`
+`Editor da ata ||`
 
-## Pauta
+`## Participantes`
 
-1. 
-2. 
+ `grupo1 | grupo2   |`
+`---------|-----------------|`
+`Fulano | Beltrano |`
 
-## Observações
+`## Pauta`
 
-1. 
-2. 
+`1. `
+`2. `
 
-## Ações
+`## Observações`
 
-1. 
-2. 
+`1. `
+`2. `
 
-## Decisões
+`## Ações`
 
-1. 
-2.
-`
+`1. `
+`2. `
+
+`## Decisões`
+
+`1. `
+`2.`
+```
