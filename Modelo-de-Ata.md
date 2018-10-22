@@ -6,6 +6,7 @@ O ideal é Criar uma pagina com o nome __Ata do dia 00-00-00__ e colocar o link 
 
 Crie o link como o exemplo abaixo:
 `[ata-do-dia-00-00-00](https://github.com/johnnyvaz1/DocumentacaoSoftware/wiki/Atas/ata-do-dia-00-00-00)`
+este link será mostrado assim: [ata-do-dia-00-00-00](https://github.com/johnnyvaz1/DocumentacaoSoftware/wiki/Atas/ata-do-dia-00-00-00)
 
 
 
