@@ -36,7 +36,7 @@
 * [Apresentação - Slides](https://docs.google.com/presentation/d/1VB8HvviuJHKFm04ddaX3kKZ-KyEOAC034PTk3kYgRCo/edit?usp=sharing)
 
 ###Gerenciamento do Projeto
-* [Plano de Iteração] (https://github.com/johnnyvaz1/DocumentacaoSoftware/wiki/Plano-de-Iteração)
+* [Plano de Iteração](https://github.com/johnnyvaz1/DocumentacaoSoftware/wiki/Plano-de-Iteração)
 * [Termo de Abertura](https://github.com/johnnyvaz1/DocumentacaoSoftware/wiki/Termo-de-Abertura)
 * [EAP](https://github.com/johnnyvaz1/DocumentacaoSoftware/wiki/EAP)
 * [Rastreabilidade de Requisitos](https://github.com/johnnyvaz1/DocumentacaoSoftware/wiki/Rastreabilidade-de-Requisitos)
