@@ -25,19 +25,20 @@ Semanalmente haverá ao menos uma reunião entre os grupos de GPP e MDS durante 
 
 |Participantes|Método    |Horário|Dia   |
 |-------------|----------|-------|------|
-|GPP          |Presencial|10:00h |Sábado|
-|Todos        |Presencial|14:00h |Sábado|
+|Todos        |Presencial|14:00h |Sexta-feira|
 
 * Caso alguém não possa participar de uma reunião deve avisar previamente;
 * Reuniões extraordinárias devem ser marcadas previamente.
 
 ### 2.4. Comunicação com o cliente
-A comunicação com o cliente é feita majoritariamente com a representante Carla Rocha, professora das disciplinas, durante o período de aula  - Terças e Quintas, entre 14h e 18h, ou nos minutos após o término das aulas. A representante elucida requisitos, esclarece tópicos, valida funcionalidades e se disponibiliza para quaisquer eventuais esclarecimentos.
 
-Reuniões extras com o cliente podem ser solicitadas, mediante prévio agendamento de acordo com a disponibilidade de algum coordenador. Tal necessidade de reuniões extras é avaliada pela equipe de gerenciamento que também se responsabiliza por  
-agendar, preparar a pauta e alocar integrantes da equipe para atender a reunião. 
+A comunicação com o cliente é feita por telefone ou pelo chat
+
+ A representante elucida requisitos, esclarece tópicos, valida funcionalidades e se disponibiliza para quaisquer eventuais esclarecimentos.
+
 
 ### 2.5 Comunicação Externa
+
 Esta descreve a comunicação com os interessados no projeto não diretamente envolvidos com sua construção. O canal de comunicação utilizado para tal é a Wiki do projeto (https://github.com/fga-gpp-mds/2016.2-SAS_FGA/wiki), na qual se encontra toda documentação produzida e contato dos integrantes da equipe, caso necessário esclarecimentos.
 
 ## 3. Estratégia de Monitoramento e Controle da Comunicação
