@@ -86,3 +86,9 @@ Luis |Gustavo |
  * Nós Analistas podemos implementar dois casos de uso?
  * Validar cronograma com a fulana
 
+## Decisões
+
+1. Devs continuou a elaboração do Documento de Arquitetura;
+2. Devs refatorou o Documento de Visão de acordo com feedbacks dados por GPP;
+3. Analista finalizou o Diagrama de Casos de Uso;
+4. Devs iniciou o Diagrama de Classes;
