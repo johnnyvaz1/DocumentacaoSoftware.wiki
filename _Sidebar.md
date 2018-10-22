@@ -1,7 +1,7 @@
 
 * [Home](https://github.com/johnnyvaz1/DocumentacaoSoftware/wiki)
 * [Post-mortem](https://github.com/johnnyvaz1/DocumentacaoSoftware/wiki/Post-mortem)
-* [Atas](https://github.com/johnnyvaz1/DocumentacaoSoftware/wiki/Atas)
+* [Atas](https://github.com/johnnyvaz1/DocumentacaoSoftware/wiki/Modelo-de-Ata)
 * [Termo de Encerramento](https://github.com/johnnyvaz1/DocumentacaoSoftware/wiki/Termo-de-Encerramento)
 
 #Release 2
