@@ -1,1 +1,1 @@
-[[UnB logo](https://johnnyvaz.com.br)](https://johnnyvaz.com.br)
+[johnnyvaz.com.br](https://johnnyvaz.com.br)
